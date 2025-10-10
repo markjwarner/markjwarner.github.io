@@ -20,9 +20,12 @@ Current PhD Supervision
 ======
 - Lisa Mekioussa Malki - Online privacy research (topic being developed)
 - Kyle Beadle - Community-based surveillance and moderation
-- Lauren Scott - Conducting social computing research into how family networks are affected by online misinformation, and how they could act as a resource to help reduce its impact. 
 
 I am currently accepting PhD student applications. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
+
+Completed PhD Supervision
+======
+- Lauren Scott - Conducting social computing research into how family networks are affected by online misinformation, and how they could act as a resource to help reduce its impact. 
 
 Current Research Fellows/Assistants
 ======
