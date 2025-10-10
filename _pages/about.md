@@ -81,6 +81,7 @@ Prior to academia, I worked as an advisor in digital forensics for a criminal in
 
 Updates
 ======
+- Sep-25: I presented findings from the Triage project at the Home Office Forensic Week
 - Oct-24: I presented initial findings from the Triage project to the The Chartered Society of Forensic Sciences
 - Oct-24: I was awarded (and started) a REPHRAIN funded project exploring the usability and user experience of online content reporting tools.
 - Sep-24: Dr Val Abreu presented an abstract at Eurocrime'24 on the Triage project.
