@@ -9,4 +9,5 @@ location: "London, UK"
 ---
 
 [COMP0056: People and Security](https://www.ucl.ac.uk/module-catalogue/modules/people-and-security-COMP0056) - Term 1 2025-2026
+
 [COMP0236 Cybersafety and Online Harms](https://www.ucl.ac.uk/module-catalogue/modules/cybersafety-and-online-harms-COMP0236) - Term 2 2025-2026
