@@ -18,7 +18,7 @@ Friday's 11:30 - 12:30
 
 Current PhD Supervision
 ======
-- Lisa Mekioussa Malki - Online privacy research (topic being developed)
+- Lisa Mekioussa Malki - Privacy of LLM-based memory mechanisms
 - Kyle Beadle - Community-based surveillance and moderation
 
 I am currently accepting PhD student applications. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
@@ -29,11 +29,11 @@ Completed PhD Supervision
 
 Current Research Fellows/Assistants
 ======
-- Dr Catherine O'Brien (Research Fellow, Triage and UseCRT Projects)
-- Dr Valeria Abreu Minero (Senior Research Fellow, Triage Project)
+- Dr Catherine O'Brien (Senior Research Fellow, Triage, UseCRT Projects, Privacy Reporting)
 
 Past Research Fellows/Assistants
 ======
+- Dr Valeria Abreu Minero (Senior Research Fellow, Triage Project)
 - Ms Liying Yang (completing here PhD at Northumbria University)
 - Dr Husnain Rafiq (now Lecturer in Cyber Security at Edge Hill University)
 - Dr Selina Sutton (OMDDAC)
@@ -42,6 +42,7 @@ I am currently accepting PhD students. Email me: mark(dot)warner(at)ucl(dot)ac(d
 
 Current research projects
 ======
+- Reimagining Privacy Harm Reporting Using Conversational User Interfaces (Google Award)
 - Usability and User Experience of Content Report Tools (UseCRT): This project is investigating the usability and user experience of online content reporting tools design to support people to report incidents of harassment (REPHRAIN funded)
 - Towards a Smart Digital Forensic Triage Tool to Support Police First Responders (TRIAGE) - ESRC funded project starting March 2024.
 - Child Sexual Abuse Conversation Dataset (CSAC): The development of a child sexual abuse conversation dataset, this project will lead to advances in our understanding of how perpetrators of child sex grooming engage online with young people through computer-mediated communication tools and platforms. The dataset will, for the first time, provide researchers with access to real-world grooming conversations (offender side only), laying the foundations for work into reactive and proactive mechanisms for limiting this behaviour across platforms, and improving digital investigation workflows (REPHRAIN Funded).
@@ -84,6 +85,8 @@ Prior to academia, I worked as an advisor in digital forensics for a criminal in
 
 Updates
 ======
+- Jan-26: Dr Catherine O'Brien was promoted to Senior Research Fellow! 
+- Dec-25: We (including Catherine O'Brien, Amid Ayobi) won Google funding for a project that looks at integration of LLMs within privacy harm reporting systems
 - Sep-25: I presented findings from the Triage project at the Home Office Forensic Week
 - Oct-24: I presented initial findings from the Triage project to the The Chartered Society of Forensic Sciences
 - Oct-24: I was awarded (and started) a REPHRAIN funded project exploring the usability and user experience of online content reporting tools.
