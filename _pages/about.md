@@ -20,6 +20,7 @@ Current PhD Supervision
 ======
 - Lisa Mekioussa Malki - Privacy of LLM-based memory mechanisms
 - Kyle Beadle - Community-based surveillance and moderation
+-  Sarah Elwahsh - Using co-design to inform the design of AI systems in health and well-being
 
 I am currently accepting PhD student applications. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
 
