@@ -14,7 +14,7 @@ In addition to my computer science background, I have an interest in design, psy
 
 Office hours (2025/26)
 ======
-Friday's 11:30 - 12:30
+Tuesday's 16:00 - 17:00
 
 Current PhD Supervision
 ======
