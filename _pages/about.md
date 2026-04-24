@@ -20,7 +20,8 @@ Current PhD Supervision
 ======
 - Lisa Mekioussa Malki - Privacy of LLM-based memory mechanisms
 - Kyle Beadle - Community-based surveillance and moderation
--  Sarah Elwahsh - Using co-design to inform the design of AI systems in health and well-being
+- Sarah Elwahsh - Using co-design to inform the design of AI systems in health and well-being
+- Beltsazar Krisetya - Information integrity governance during political stress tests
 
 I am currently accepting PhD student applications. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
 
@@ -43,6 +44,8 @@ I am currently accepting PhD students. Email me: mark(dot)warner(at)ucl(dot)ac(d
 
 Current research projects
 ======
+- Lisa Malki sucessfully presented her research within the CHI'26 student mentoring programme, well done!
+- I was involved in running a very sucessful CHI'26 worksghop on consent and control in the age of AI
 - Reimagining Privacy Harm Reporting Using Conversational User Interfaces (Google Award)
 - Usability and User Experience of Content Report Tools (UseCRT): This project is investigating the usability and user experience of online content reporting tools design to support people to report incidents of harassment (REPHRAIN funded)
 - Towards a Smart Digital Forensic Triage Tool to Support Police First Responders (TRIAGE) - ESRC funded project starting March 2024.
