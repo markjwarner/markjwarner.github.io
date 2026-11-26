@@ -12,18 +12,23 @@ I'm an Associate Professor of Information Security in the Computer Science Depar
 
 In addition to my computer science background, I have an interest in design, psychology, and sociology. I draw from these disciplines in my research which is centred around understanding and improving various online social interactions and computer and AI-mediated communication behaviours. In particular, I am interested in how social computing technologies can be designed to reduce online harms such as cyberbullying, child abuse, and misinformation spread. Whilst this is my primary area of research, I am also interested in research at the intersection of technology, crime and policing having previously spent over 10 years working within digital policing/forensics. 
 
-Office hours (2025/26)
-======
-Tuesday's 16:00 - 17:00
-
-Current PhD Supervision
+Current Primary PhD Supervisions
 ======
 - Lisa Mekioussa Malki - Privacy of LLM-based memory mechanisms
+- Julia Mathews - Designing child friendly harm reporting tools within online gaming environments
+- Harriet Vickers - Examining visual forms of online toxicity and hate
+- Janine Obiri - Measuring harm in online conspiracy theory communities
+- Abdulwasii Ajayi - Developing techniques for measuring online harms at scale
+
+Current Secondary PhD Supervisions
+======
 - Kyle Beadle - Community-based surveillance and moderation
 - Sarah Elwahsh - Using co-design to inform the design of AI systems in health and well-being
 - Beltsazar Krisetya - Information integrity governance during political stress tests
+- Martin Rowe - Understanding the role of dating app design in supporting harmful forms of Chemsex
+- Eva-Marie Maier - Investigating the effectiveness of smartphone 
 
-I am currently accepting PhD student applications. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
+I am currently not accepting new PhD student applications.
 
 Completed PhD Supervision
 ======
@@ -40,12 +45,8 @@ Past Research Fellows/Assistants
 - Dr Husnain Rafiq (now Lecturer in Cyber Security at Edge Hill University)
 - Dr Selina Sutton (OMDDAC)
 
-I am currently accepting PhD students. Email me: mark(dot)warner(at)ucl(dot)ac(dot)uk
-
 Current research projects
 ======
-- Lisa Malki sucessfully presented her research within the CHI'26 student mentoring programme, well done!
-- I was involved in running a very sucessful CHI'26 worksghop on consent and control in the age of AI
 - Reimagining Privacy Harm Reporting Using Conversational User Interfaces (Google Award)
 - Usability and User Experience of Content Report Tools (UseCRT): This project is investigating the usability and user experience of online content reporting tools design to support people to report incidents of harassment (REPHRAIN funded)
 - Towards a Smart Digital Forensic Triage Tool to Support Police First Responders (TRIAGE) - ESRC funded project starting March 2024.
@@ -89,6 +90,8 @@ Prior to academia, I worked as an advisor in digital forensics for a criminal in
 
 Updates
 ======
+- Apr-26: Lisa Malki sucessfully presented her research within the CHI'26 student mentoring programme, well done!
+- Apr-26: I was involved in running a very sucessful CHI'26 worksghop on consent and control in the age of AI
 - Jan-26: Dr Catherine O'Brien was promoted to Senior Research Fellow! 
 - Dec-25: We (including Catherine O'Brien, Amid Ayobi) won Google funding for a project that looks at integration of LLMs within privacy harm reporting systems
 - Sep-25: I presented findings from the Triage project at the Home Office Forensic Week
